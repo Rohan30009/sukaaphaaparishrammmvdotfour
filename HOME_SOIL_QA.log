@@ -1,0 +1,66 @@
+PASS apsc all correct score
+PASS apsc all wrong score
+PASS apsc no attempts
+PASS apsc correct = maintenance
+PASS apsc all wrong = misconception
+PASS apsc guessing = fragile
+PASS apsc slow correct = speed gap
+PASS apsc distinct plans
+PASS apsc plan IDs unique; 9 assignments
+PASS apsc missing practice fallback
+PASS apsc render all profiles without exception
+PASS apsc attempt-specific checklist
+PASS apsc question render hides difficulty annotations
+PASS adre all correct score
+PASS adre all wrong score
+PASS adre no attempts
+PASS adre correct = maintenance
+PASS adre all wrong = misconception
+PASS adre guessing = fragile
+PASS adre slow correct = speed gap
+PASS adre distinct plans
+PASS adre plan IDs unique; 9 assignments
+PASS adre missing practice fallback
+PASS adre render all profiles without exception
+PASS adre attempt-specific checklist
+PASS adre question render hides difficulty annotations
+PASS all 90 mappings and resource links
+PASS practice records present in original and verified; diagnostic excluded
+28 checks passed (node VM; no real browser)
+✔ tests/diagnostic.test.cjs (1007.763122ms)
+✔ question ID from screenshot loads, saves and reviews without legacy global (45.790699ms)
+✔ module-only picker offers every mapped concept and saves with deduplication (24.918547ms)
+✔ concurrent data loading, excluded X answer and rendered entry points (25.199726ms)
+✔ revised academic cards have unique, specific fronts; no raw trap dicts; mappings remain complete (34.216518ms)
+✔ two-sided reviewer hides answer and ratings until flipped, and refreshes saved legacy text without losing schedule (16.309043ms)
+✔ History data cover all 50 modules with unique cards, complete safe PYQ mappings and same-subject links (146.538614ms)
+✔ History question opens two-sided cards with a safe original PYQ, preserves Polity, updates one deck (82.100812ms)
+✔ Economics bank covers all 72 modules; question mappings, category statistics and safe original cards resolve (42.598113ms)
+✔ Economics picker, three-subject lazy load, shared deck, schedule and original exclusion (112.51906ms)
+✔ Geography bank covers all 38 modules; unique prompts, same-subject links and safe original cards (108.985576ms)
+✔ Four-subject independent loading and mixed deck, Geography original options, recall picker, scheduling and safety (326.0942ms)
+✔ reference-checked new question cohort uses existing module links, original cards and shared scheduler (105.786405ms)
+✔ repository round trip, scope, existing progress and incomplete backup (6.309889ms)
+✔ recycle complete subject groups; stable subsets and across browser refresh (669.964121ms)
+✔ essential loader defers full recalls; deduplicates and validates (122.661505ms)
+✔ explicitly provisional, dropped or unverified items are excluded from new scored pools (5.851908ms)
+✔ ordered feature scripts register the QB recycle handler and initialize in classic script context (736.496874ms)
+✔ existing mock marking values unchanged (4.732938ms)
+✔ catalogue references valid unique IDs without copying question text (212.824559ms)
+✔ full Series A pilot resolves every source position without changing canonical bank order (14.065044ms)
+✔ option permutation retains canonical answer and canonical telemetry letter; rejects malformed mappings (21.325957ms)
+✔ 2022 Series D pilot resolves all 100 positions, with one unresolved answer quarantined (10.447077ms)
+✔ new Allied papers are review gated and added cohort is eligible for shared practice (73.714789ms)
+✔ official provisional evidence is series-specific, review gated, and conflicts cannot be scored (313.96998ms)
+✔ Home Guards and Soil Conservation Ranger include all 200 positions and protect disputed answers (1364.43234ms)
+✔ Paar is pinned to English→Assamese; sentence boundaries and token limits (41.538167ms)
+✔ Numerals, percentages and dates are guarded and formulas retain English (0.699167ms)
+✔ Both entry pages load shared UI; no model is requested until translation (5.574793ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2805.929084

@@ -1,0 +1,65 @@
+PASS apsc all correct score
+PASS apsc all wrong score
+PASS apsc no attempts
+PASS apsc correct = maintenance
+PASS apsc all wrong = misconception
+PASS apsc guessing = fragile
+PASS apsc slow correct = speed gap
+PASS apsc distinct plans
+PASS apsc plan IDs unique; 9 assignments
+PASS apsc missing practice fallback
+PASS apsc render all profiles without exception
+PASS apsc attempt-specific checklist
+PASS apsc question render hides difficulty annotations
+PASS adre all correct score
+PASS adre all wrong score
+PASS adre no attempts
+PASS adre correct = maintenance
+PASS adre all wrong = misconception
+PASS adre guessing = fragile
+PASS adre slow correct = speed gap
+PASS adre distinct plans
+PASS adre plan IDs unique; 9 assignments
+PASS adre missing practice fallback
+PASS adre render all profiles without exception
+PASS adre attempt-specific checklist
+PASS adre question render hides difficulty annotations
+PASS all 90 mappings and resource links
+PASS practice records present in original and verified; diagnostic excluded
+28 checks passed (node VM; no real browser)
+✔ tests/diagnostic.test.cjs (7233.819143ms)
+✔ question ID from screenshot loads, saves and reviews without legacy global (289.360178ms)
+✔ module-only picker offers every mapped concept and saves with deduplication (435.737792ms)
+✔ concurrent data loading, excluded X answer and rendered entry points (153.606984ms)
+✔ revised academic cards have unique, specific fronts; no raw trap dicts; mappings remain complete (518.451749ms)
+✔ two-sided reviewer hides answer and ratings until flipped, and refreshes saved legacy text without losing schedule (65.549136ms)
+✔ History data cover all 50 modules with unique cards, complete safe PYQ mappings and same-subject links (840.567826ms)
+✔ History question opens two-sided cards with a safe original PYQ, preserves Polity, updates one deck (497.69994ms)
+✔ Economics bank covers all 72 modules; question mappings, category statistics and safe original cards resolve (129.340841ms)
+✔ Economics picker, three-subject lazy load, shared deck, schedule and original exclusion (80.126998ms)
+✔ Geography bank covers all 38 modules; unique prompts, same-subject links and safe original cards (198.483783ms)
+✔ Four-subject independent loading and mixed deck, Geography original options, recall picker, scheduling and safety (456.170503ms)
+✔ reference-checked new question cohort uses existing module links, original cards and shared scheduler (203.20559ms)
+✔ repository round trip, scope, existing progress and incomplete backup (27.810865ms)
+✔ recycle complete subject groups; stable subsets and across browser refresh (2144.052546ms)
+✔ essential loader defers full recalls; deduplicates and validates (180.32633ms)
+✔ explicitly provisional, dropped or unverified items are excluded from new scored pools (8.063833ms)
+✔ ordered feature scripts register the QB recycle handler and initialize in classic script context (2248.748603ms)
+✔ existing mock marking values unchanged (23.851137ms)
+✔ catalogue references valid unique IDs without copying question text (825.962935ms)
+✔ full Series A pilot resolves every source position without changing canonical bank order (33.687504ms)
+✔ option permutation retains canonical answer and canonical telemetry letter; rejects malformed mappings (155.73423ms)
+✔ 2022 Series D pilot resolves all 100 positions, with one unresolved answer quarantined (116.478471ms)
+✔ new Allied papers are review gated and added cohort is eligible for shared practice (391.429217ms)
+✔ official provisional evidence is series-specific, review gated, and conflicts cannot be scored (480.356065ms)
+✔ Paar is pinned to English→Assamese; sentence boundaries and token limits (290.345832ms)
+✔ Numerals, percentages and dates are guarded and formulas retain English (2.46652ms)
+✔ Both entry pages load shared UI; no model is requested until translation (23.536805ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10056.352633
